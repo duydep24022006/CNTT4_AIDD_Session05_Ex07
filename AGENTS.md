@@ -1,0 +1,11 @@
+# Quy ước dự án
+- Mọi nhãn, nút, thông báo và lỗi trên giao diện viết bằng tiếng Việt có dấu.
+- Ngày hiển thị theo mẫu "<Thứ>, dd/mm" (ví dụ "Thứ Hai, 14/12"), khung giờ theo mẫu "HH:MM–HH:MM" (dùng dấu en-dash).
+- Chỉ dùng CSS thuần và các biến màu sẵn có trong src/styles.css (--primary, --border, --text, --muted, --bg); không cài thêm thư viện UI ngoài.
+- Hủy lịch chỉ đánh dấu mềm qua cột cancelled_at; mọi màn danh sách lịch chỉ hiển thị lịch chưa hủy (cancelled_at IS NULL).
+- Danh sách lịch luôn sắp xếp tăng dần theo ngày (date ASC) rồi giờ bắt đầu (start_time ASC).
+- Khi danh sách không có dữ liệu phải hiển thị khối .empty-state kèm lời nhắn tiếng Việt rõ ràng.
+- Mọi màn lấy dữ liệu thật từ API /api/*, không hardcode danh sách phòng hoặc lịch đặt mẫu ở frontend.
+- Không sửa cấu trúc bảng rooms/bookings hoặc phá vỡ đường dẫn và định dạng JSON của các API đang có.
+- Màn chỉ xem (như "Lịch theo phòng") không hiển thị nút đặt/sửa/hủy lịch và không gửi yêu cầu ghi dữ liệu.
+- Thay đổi phải giữ nguyên hoạt động của 3 màn cũ (Phòng họp, Đặt phòng, Lịch của tôi) và chạy đạt npm run build.
